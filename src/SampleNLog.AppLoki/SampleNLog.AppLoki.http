@@ -1,0 +1,6 @@
+@SampleNLog.AppLoki_HostAddress = http://localhost:5128
+
+GET {{SampleNLog.AppLoki_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+@SampleNLog.AppElasticsearch_HostAddress = http://localhost:5265
+
+GET {{SampleNLog.AppElasticsearch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 
-namespace GHLearning.NLogSample.AppElasticsearch.Controllers;
+namespace SampleNLog.AppElasticsearch.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

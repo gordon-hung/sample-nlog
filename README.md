@@ -1,6 +1,6 @@
-﻿# ghlearning-nlog-sample
+﻿# sample-nlog
 
-[![.NET](https://github.com/gordon-hung/ghlearning-nlog-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-nlog-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-nlog-sample)
+[![.NET](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-nlog)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -14,11 +14,11 @@ All demo projects live under `src`. Each one is a complete ASP.NET Core Web API 
 
 | Project | Target |
 |---|---|
-| `GHLearning.NLogSample.AppConsole` | Console and file |
-| `GHLearning.NLogSample.AppElasticsearch` | Elasticsearch |
-| `GHLearning.NLogSample.AppLoki` | Grafana Loki |
-| `GHLearning.NLogSample.AppSeq` | Seq |
-| `GHLearning.NLogSample.AppSentry` | Sentry |
+| `SampleNLog.AppConsole` | Console and file |
+| `SampleNLog.AppElasticsearch` | Elasticsearch |
+| `SampleNLog.AppLoki` | Grafana Loki |
+| `SampleNLog.AppSeq` | Seq |
+| `SampleNLog.AppSentry` | Sentry |
 
 ## Key features
 
@@ -42,7 +42,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download), plus the ta
 
 ```bash
 dotnet build
-dotnet run --project src/GHLearning.NLogSample.AppConsole
+dotnet run --project src/SampleNLog.AppConsole
 ```
 
 Call the `LoggersController` endpoints and check the output in the target system.

@@ -1,6 +1,6 @@
-# ghlearning-nlog-sample
+# sample-nlog
 
-[![.NET](https://github.com/gordon-hung/ghlearning-nlog-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-nlog-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-nlog-sample)
+[![.NET](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-nlog)
 
 [English](README.md) | **繁體中文**
 
@@ -14,11 +14,11 @@
 
 | 專案 | 記錄目標 |
 |---|---|
-| `GHLearning.NLogSample.AppConsole` | 主控台與檔案 |
-| `GHLearning.NLogSample.AppElasticsearch` | Elasticsearch |
-| `GHLearning.NLogSample.AppLoki` | Grafana Loki |
-| `GHLearning.NLogSample.AppSeq` | Seq |
-| `GHLearning.NLogSample.AppSentry` | Sentry |
+| `SampleNLog.AppConsole` | 主控台與檔案 |
+| `SampleNLog.AppElasticsearch` | Elasticsearch |
+| `SampleNLog.AppLoki` | Grafana Loki |
+| `SampleNLog.AppSeq` | Seq |
+| `SampleNLog.AppSentry` | Sentry |
 
 ## 主要功能
 
@@ -42,7 +42,7 @@
 
 ```bash
 dotnet build
-dotnet run --project src/GHLearning.NLogSample.AppConsole
+dotnet run --project src/SampleNLog.AppConsole
 ```
 
 呼叫 `LoggersController` 的端點，並在目標系統中查看輸出。

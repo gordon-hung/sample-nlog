@@ -3,7 +3,7 @@ using System.Net.Sockets;
 using System.Reflection;
 using Microsoft.AspNetCore.Mvc;
 
-namespace GHLearning.NLogSample.AppSeq.Controllers;
+namespace SampleNLog.AppConsole.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

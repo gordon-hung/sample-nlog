@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 
-namespace GHLearning.NLogSample.AppConsole.Controllers;
+namespace SampleNLog.AppSeq.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]
