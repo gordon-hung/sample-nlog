@@ -1,6 +1,6 @@
 ﻿# sample-nlog
 
-[![.NET](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-nlog)
+[![.NET](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-nlog)
 
 **English** | [繁體中文](README.zh-TW.md)
 
