@@ -15,6 +15,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleNLog.AppSentry", "src
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleNLog.AppLoki", "src\SampleNLog.AppLoki\SampleNLog.AppLoki.csproj", "{64C95C73-84A9-4E4C-A323-AA328EF567E3}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleNLog.AppTests", "tests\SampleNLog.AppTests\SampleNLog.AppTests.csproj", "{5E949B87-9022-4AD2-A760-377661022411}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +45,10 @@ Global
 		{64C95C73-84A9-4E4C-A323-AA328EF567E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{64C95C73-84A9-4E4C-A323-AA328EF567E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{64C95C73-84A9-4E4C-A323-AA328EF567E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E949B87-9022-4AD2-A760-377661022411}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E949B87-9022-4AD2-A760-377661022411}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E949B87-9022-4AD2-A760-377661022411}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E949B87-9022-4AD2-A760-377661022411}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -51,6 +59,7 @@ Global
 		{D199DA9B-6E21-4B52-A97D-06B63E6A7546} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{DE24766E-13D1-4D7D-9949-C73420202FAF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{64C95C73-84A9-4E4C-A323-AA328EF567E3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{5E949B87-9022-4AD2-A760-377661022411} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {CB71A6A4-7202-4FB4-84A1-0698272C83D2}

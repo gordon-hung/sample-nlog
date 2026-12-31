@@ -1,6 +1,6 @@
 # sample-nlog
 
-[![.NET](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-nlog)
+[![.NET](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-nlog) [![codecov](https://codecov.io/github/gordon-hung/sample-nlog/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-nlog)
 
 [English](README.md) | **繁體中文**
 
@@ -56,6 +56,14 @@ dotnet run --project src/SampleNLog.AppConsole
 - [NLog.Targets.Loki](https://github.com/corentinaltepe/nlog.loki)
 - [NLog.Targets.Sentry3](https://github.com/CurtisInstruments/NLog.Targets.Sentry)
 - [NLog.Targets.Seq](https://github.com/datalust/nlog-targets-seq)
+
+## 執行測試
+
+```bash
+dotnet test
+```
+
+`tests/SampleNLog.AppTests` 的測試不需要任何目標系統：所有 NLog target 都換成記憶體 target。
 
 ## 給 AI agent
 

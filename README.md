@@ -1,6 +1,6 @@
 ﻿# sample-nlog
 
-[![.NET](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-nlog)
+[![.NET](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-nlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-nlog) [![codecov](https://codecov.io/github/gordon-hung/sample-nlog/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-nlog)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -56,6 +56,14 @@ Call the `LoggersController` endpoints and check the output in the target system
 - [NLog.Targets.Loki](https://github.com/corentinaltepe/nlog.loki)
 - [NLog.Targets.Sentry3](https://github.com/CurtisInstruments/NLog.Targets.Sentry)
 - [NLog.Targets.Seq](https://github.com/datalust/nlog-targets-seq)
+
+## Running the tests
+
+```bash
+dotnet test
+```
+
+The tests in `tests/SampleNLog.AppTests` need none of the target systems: every NLog target is replaced with a memory target.
 
 ## For AI agents
 

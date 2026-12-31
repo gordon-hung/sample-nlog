@@ -25,17 +25,19 @@ The README explains what this sample demonstrates, how it is organised and how t
   - `src/SampleNLog.AppLoki/SampleNLog.AppLoki.csproj` (web)
   - `src/SampleNLog.AppSentry/SampleNLog.AppSentry.csproj` (web)
   - `src/SampleNLog.AppSeq/SampleNLog.AppSeq.csproj` (web)
+  - `tests/SampleNLog.AppTests/SampleNLog.AppTests.csproj` (tests)
 
 ## Build and test
 
 ```bash
 dotnet restore
 dotnet build
+dotnet test
 ```
 
-This repository has no test projects. At minimum, make sure `dotnet build` succeeds without new warnings.
+Tests must stay isolated: never connect to a real Elasticsearch, Loki, Seq, Sentry or any other external service. Start the apps through `IsolatedAppFactory`, which replaces every NLog target with a memory target. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
 
-CI runs on GitHub Actions: `.github/workflows/dotnet.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
+CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/dotnet.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
 
 ## Conventions
 
