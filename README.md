@@ -20,6 +20,8 @@ All demo projects live under `src`. Each one is a complete ASP.NET Core Web API 
 | `SampleNLog.AppSeq` | Seq |
 | `SampleNLog.AppSentry` | Sentry |
 
+Each app keeps its NLog setup in `Program.cs` and `nlog.config`. The Web API plumbing that is the same everywhere (controllers, OpenAPI, health checks) lives in `SampleNLog.ServiceDefaults`.
+
 ## Key features
 
 ### Standardised API endpoints

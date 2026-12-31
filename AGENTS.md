@@ -25,6 +25,7 @@ The README explains what this sample demonstrates, how it is organised and how t
   - `src/SampleNLog.AppLoki/SampleNLog.AppLoki.csproj` (web)
   - `src/SampleNLog.AppSentry/SampleNLog.AppSentry.csproj` (web)
   - `src/SampleNLog.AppSeq/SampleNLog.AppSeq.csproj` (web)
+  - `src/SampleNLog.ServiceDefaults/SampleNLog.ServiceDefaults.csproj` (library, Web API setup shared by every app)
   - `tests/SampleNLog.AppTests/SampleNLog.AppTests.csproj` (tests)
 
 ## Build and test
@@ -42,6 +43,7 @@ CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/d
 ## Conventions
 
 - Follow the existing code style and `.editorconfig` (when present). Match the surrounding code before introducing new patterns.
+- Put setup that is identical in every app in `SampleNLog.ServiceDefaults`; keep the NLog setup that a sample demonstrates in its own `Program.cs` and `nlog.config`.
 - Async methods end with `Async`; interfaces start with `I`; prefer constructor injection.
 - Values in `appsettings*.json` are local development samples. Never commit real secrets, tokens or connection strings.
 - Commit messages follow Conventional Commits (`feat:`, `fix:`, `refactor:`, `docs:`, `chore:`, `ci:`).

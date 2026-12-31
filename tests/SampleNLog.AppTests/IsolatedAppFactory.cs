@@ -17,7 +17,7 @@ namespace SampleNLog.AppTests;
 public sealed class IsolatedAppFactory<TMarker>(string environment = "Development") : WebApplicationFactory<TMarker>
 	where TMarker : class
 {
-	public MemoryTarget Logs { get; } = new("memory") { Layout = "${level}|${logger:shortName=true}|${message}|${exception:format=message}" };
+	public MemoryTarget Logs { get; } = new("memory") { Layout = "${level}|${logger}|${message}|${exception:format=message}" };
 
 	protected override void ConfigureWebHost(IWebHostBuilder builder)
 		=> builder

@@ -28,7 +28,9 @@ public abstract class AppTests<TMarker> where TMarker : class
 		using var response = await client.GetAsync($"/api/Loggers{path}");
 
 		Assert.Equal(HttpStatusCode.OK, response.StatusCode);
-		Assert.Equal(expected, factory.Logs.Logs.Where(x => x.Contains("|LoggersController|")));
+		// The logger name must be the controller of the app, not the shared base class.
+		var prefix = $"{typeof(TMarker).Namespace}.";
+		Assert.Equal(expected, factory.Logs.Logs.Where(x => x.Contains($"|{prefix}LoggersController|")).Select(x => x.Replace(prefix, string.Empty)));
 	}
 
 	[Fact]

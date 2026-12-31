@@ -20,6 +20,8 @@
 | `SampleNLog.AppSeq` | Seq |
 | `SampleNLog.AppSentry` | Sentry |
 
+各應用程式的 NLog 設定保留在自己的 `Program.cs` 與 `nlog.config`。所有應用程式相同的 Web API 基礎設定（controller、OpenAPI、健康檢查）放在 `SampleNLog.ServiceDefaults`。
+
 ## 主要功能
 
 ### 標準化 API 端點
