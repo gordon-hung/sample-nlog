@@ -72,4 +72,4 @@ app.UseHealthChecks("/healthz", new Microsoft.AspNetCore.Diagnostics.HealthCheck
 	}
 });
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
