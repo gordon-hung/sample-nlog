@@ -38,7 +38,7 @@ dotnet test
 
 Tests must stay isolated: never connect to a real Elasticsearch, Loki, Seq, Sentry or any other external service. Start the apps through `IsolatedAppFactory`, which replaces every NLog target with a memory target. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
 
-CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/dotnet.yml`, `.github/workflows/osv-scanner.yml`, `.github/workflows/sonarcloud.yml`. The OSV-Scanner workflow generates `packages.lock.json` during the run so that transitive packages are scanned; do not commit that file. Keep the `dotnet-version` in every workflow in line with the target framework.
+CI runs on GitHub Actions: `.github/workflows/build.yml`, `.github/workflows/coverage.yml`, `.github/workflows/osv-scanner.yml`, `.github/workflows/sonarcloud.yml`. The OSV-Scanner workflow generates `packages.lock.json` during the run so that transitive packages are scanned; do not commit that file. Keep the `dotnet-version` in every workflow in line with the target framework.
 
 ## Conventions
 
